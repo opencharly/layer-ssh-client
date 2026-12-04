@@ -44,7 +44,7 @@ is recorded via its per-distro `package_map`.
 - `charly.yml` — the `ssh-client:` candy entity (the
   `distro.{arch,debian,fedora,ubuntu}:` package sections and the `check:` probes)
   and the embedded `ssh-client-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
